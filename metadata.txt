@@ -1,0 +1,16 @@
+[general]
+name=Cross-Layer Avoid Overlap
+qgisMinimumVersion=3.30
+qgisMaximumVersion=4.99
+description=Automatically clips polygons while digitizing to avoid overlaps with the edited layer and other visible or selected polygon layers.
+about=Clips newly digitized or modified polygons so they do not overlap features in the edited layer or in other polygon layers (all visible layers, or only the ones you select). Works independently of the built-in QGIS overlap setting: while the plugin is on, overlaps are clipped even if QGIS is set to Allow Overlap. Turn the plugin off to allow overlaps.
+version=1.0.0
+author=Damar Galih Maulida
+email=damargalih.big@gmail.com
+category=Vector
+icon=icon.svg
+experimental=False
+deprecated=False
+repository=https://github.com/damskrey/Cross-Layer-Avoid-Overlap
+tracker=https://github.com/damskrey/Cross-Layer-Avoid-Overlap/issues
+homepage=https://github.com/damskrey/Cross-Layer-Avoid-Overlap
