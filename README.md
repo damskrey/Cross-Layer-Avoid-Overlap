@@ -26,11 +26,13 @@ QGIS 3.30 or later, including 4.x.
 2. Use the arrow next to the button to choose the reference layers.
 3. Start editing a polygon layer and digitize across a neighbouring polygon. The overlapping part is removed automatically.
 
+The plugin works independently of the built-in QGIS overlap setting. While the plugin is on, overlaps are clipped even if QGIS is set to Allow Overlap. Turn the plugin off to allow overlaps.
+
 ## Tips
 
 - Enable snapping (vertex and segment) along shared boundaries.
 - Use the same CRS for all layers.
-- Turn off the built-in QGIS avoid overlap option while using this plugin.
+- Set the built-in QGIS overlap option to Allow Overlap, so clipping does not run twice.
 - Verify results with the Topology Checker.
 
 ## Limitations
